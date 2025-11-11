@@ -24,7 +24,23 @@ Experimental results demonstrate that **multimodal integration and GA optimizati
 This repository contains the **source code implementation** for the CNN-LSTM-GA architecture described in the paper.  
 Due to **ethical and privacy constraints**, the **EEG data used in this research cannot be shared**, as they contain sensitive health information from human subjects.  
 
+###🧩 Repository Structure  
 
+```text
+├── LICENSE                   # Project license  
+├── README.md                 # Project documentation  
+├── .env                      # Environment configuration (optional variables)  
+├── environment.yml           # Conda environment and dependencies  
+│  
+├── callback.py               # Training callbacks and monitoring functions  
+├── database.py               # Data loading, preprocessing, and management  
+├── ga_functions.py           # Core functions for Genetic Algorithm operators  
+├── genetic_search.py         # GA-based feature selection and hyperparameter optimization  
+├── neural_network.py         # CNN-LSTM model architecture definition  
+├── wrapper.py                # Wrapper integrating GA search and CNN-LSTM training pipeline  
+├── mainGA.ipynb              # Jupyter notebook example for running the GA and testing the model  
+│  
+└── requirements.txt          # (optional) Python dependencies list if using pip  
 ---
 
 ## 🚫 Data Availability  
