@@ -40,7 +40,8 @@ Due to **ethical and privacy constraints**, the **EEG data used in this research
 ├── wrapper.py                # Wrapper integrating GA search and CNN-LSTM training pipeline  
 ├── mainGA.ipynb              # Jupyter notebook example for running the GA and testing the model  
 │  
-└── requirements.txt          # (optional) Python dependencies list if using pip  
+└── requirements.txt          # (optional) Python dependencies list if using pip
+```
 ---
 
 ## 🚫 Data Availability  
