@@ -24,7 +24,7 @@ Experimental results demonstrate that **multimodal integration and GA optimizati
 This repository contains the **source code implementation** for the CNN-LSTM-GA architecture described in the paper.  
 Due to **ethical and privacy constraints**, the **EEG data used in this research cannot be shared**, as they contain sensitive health information from human subjects.  
 
-###🧩 Repository Structure  
+🧩 Repository Structure  
 
 ```text
 ├── LICENSE                   # Project license  
